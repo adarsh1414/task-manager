@@ -136,25 +136,12 @@ Use tools like:
 
 ---
 
-## 📸 Screenshots (Optional)
-
-*Add screenshots of your UI here to make it more attractive*
-
----
-
 ## 🚀 Future Improvements
 
 * Add task deadlines & reminders
 * Improve UI/UX design
 * Add role-based authentication
 * Deploy frontend & backend
-
----
-
-## 📌 Resume Description
-
-Built a full-stack Task Manager using Node.js, Express, MongoDB, and React.
-Implemented JWT authentication, REST APIs, and user-specific task management.
 
 ---
 
